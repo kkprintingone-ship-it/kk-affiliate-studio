@@ -35,3 +35,13 @@
 ### Notes
 - Pengguna tetap dapat meninjau dan melengkapi brief sebelum membuat storyboard.
 - Integrasi AI gambar/video/voice-over eksternal belum diaktifkan; memerlukan backend aman dan API key layanan terkait.
+
+
+## [1.3.0] - 2026-12-27
+### Added
+- Generator Konten kini otomatis membuat storyboard sesuai topik, platform, gaya, dan durasi yang dipilih.
+- Tombol Salin Paket Lengkap menggabungkan naskah, caption, CTA, hashtag, dan seluruh adegan storyboard.
+- Setiap paket konten menyimpan hubungan ke storyboard yang dibuat bersamanya.
+### Notes
+- Storyboard tetap berbasis template lokal dan prompt visual; belum menghasilkan file video atau audio secara otomatis.
+- Data tetap disimpan secara lokal pada browser pengguna.
