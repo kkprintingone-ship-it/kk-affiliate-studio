@@ -55,3 +55,14 @@
 ### Notes
 - Fitur ini merupakan prompt studio; belum mengirim permintaan ke API pembuat gambar eksternal.
 - API key tidak disimpan di frontend. Integrasi generasi gambar otomatis membutuhkan backend aman dan penyedia layanan yang dipilih.
+
+
+## [1.5.0] - 2026-12-27
+### Added
+- ChatGPT Content Studio untuk menyusun prompt terarah dari brief dan data produk affiliate.
+- Prompt meminta ChatGPT membuat konsep, pilihan hook, naskah, storyboard rinci, caption TikTok dan Shopee Video, CTA, hashtag, cover, serta checklist verifikasi.
+- Area untuk menempel hasil ChatGPT dan menyimpan paket konten secara lokal di browser.
+- Daftar paket tersimpan dengan fitur lihat, salin, dan hapus.
+### Notes
+- Tidak menggunakan API berbayar atau terhubung otomatis ke ChatGPT. Pengguna menyalin prompt ke ChatGPT dan menempel hasilnya kembali.
+- Semua data paket disimpan di LocalStorage browser pengguna.
