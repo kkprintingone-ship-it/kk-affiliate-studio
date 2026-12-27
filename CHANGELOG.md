@@ -45,3 +45,13 @@
 ### Notes
 - Storyboard tetap berbasis template lokal dan prompt visual; belum menghasilkan file video atau audio secara otomatis.
 - Data tetap disimpan secara lokal pada browser pengguna.
+
+
+## [1.4.0] - 2026-12-27
+### Added
+- AI Visual Studio untuk membuat prompt gambar per adegan dari storyboard tersimpan.
+- Pilihan gaya visual dan rasio gambar 9:16, 1:1, 4:5, dan 16:9.
+- Salin prompt per adegan atau seluruh prompt dalam satu paket.
+### Notes
+- Fitur ini merupakan prompt studio; belum mengirim permintaan ke API pembuat gambar eksternal.
+- API key tidak disimpan di frontend. Integrasi generasi gambar otomatis membutuhkan backend aman dan penyedia layanan yang dipilih.
