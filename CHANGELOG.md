@@ -26,3 +26,12 @@
 ### Notes
 - Storyboard dibuat menggunakan template lokal; prompt visual dapat digunakan pada layanan pembuat gambar/video AI pilihan pengguna.
 - Belum ada pembuatan video atau gambar otomatis dari prompt.
+
+
+## [1.2.0] - 2026-12-27
+### Added
+- Alur terhubung dari Generator Konten ke Storyboard Studio melalui tombol Buat Storyboard.
+- Brief storyboard otomatis diisi dari topik, platform, gaya, dan naskah/caption konten yang sudah dibuat.
+### Notes
+- Pengguna tetap dapat meninjau dan melengkapi brief sebelum membuat storyboard.
+- Integrasi AI gambar/video/voice-over eksternal belum diaktifkan; memerlukan backend aman dan API key layanan terkait.
