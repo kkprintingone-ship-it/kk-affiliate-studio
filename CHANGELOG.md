@@ -16,3 +16,13 @@
 - Penyimpanan lokal browser; belum ada sinkronisasi cloud.
 - Generator menggunakan template lokal, bukan AI eksternal.
 - API marketplace belum dihubungkan; metrik dimasukkan manual.
+
+## [1.1.0] - 2026-12-27
+### Added
+- Storyboard Studio dengan alur hook, masalah, pengenalan produk, demonstrasi, manfaat, dan CTA.
+- Setiap adegan dilengkapi durasi, arahan visual, gerakan kamera, teks layar, voice-over, dan prompt visual AI.
+- Storyboard tersimpan dalam LocalStorage dan dapat disalin atau dijadwalkan.
+- Struktur penyimpanan lama tetap dipertahankan; properti storyboard ditambahkan dengan fallback untuk data lama.
+### Notes
+- Storyboard dibuat menggunakan template lokal; prompt visual dapat digunakan pada layanan pembuat gambar/video AI pilihan pengguna.
+- Belum ada pembuatan video atau gambar otomatis dari prompt.
