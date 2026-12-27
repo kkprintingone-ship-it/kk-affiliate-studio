@@ -8,7 +8,7 @@
 - Generator ide konten harian.
 - Unggah, kompresi, dan hapus foto produk.
 - Kalender bulanan dan manajemen jadwal posting.
-- Riwayat draf konten dan tampilan detail hasil.
+- Riwayat draf konten, tampilan detail hasil, dan penanda status sudah posting.
 - Laporan performa berdasarkan input manual dengan grafik tayangan.
 - Layout responsif untuk desktop dan ponsel.
 
